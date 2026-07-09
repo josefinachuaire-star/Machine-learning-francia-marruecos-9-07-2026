@@ -1,0 +1,215 @@
+fecha,local,visitante,goles_local,goles_visitante,torneo,fase,ranking_local,ranking_visitante,forma_local_5,forma_visitante,gol_avg_local,gol_avg_visitante,goles_contra_local,goles_contra_visitante
+2022-11-15,France,Morocco,2,0,World Cup,Semifinal,4,22,13,10,2.1,1.4,0.4,0.8
+2022-12-18,Argentina,France,3,3,World Cup,Final,3,4,12,13,1.8,2.1,0.6,0.4
+2022-12-14,France,Morocco,2,0,World Cup,Semifinal,4,22,12,10,2.0,1.3,0.5,0.7
+2022-12-10,Croatia,Argentina,0,3,World Cup,Semifinal,12,3,9,12,1.2,1.9,1.0,0.5
+2022-12-09,France,England,2,1,World Cup,Quarterfinal,4,5,11,10,2.0,1.6,0.6,0.8
+2022-12-06,Morocco,Portugal,1,0,World Cup,Quarterfinal,22,8,9,8,1.2,1.4,0.7,0.9
+2022-12-04,England,France,1,2,World Cup,Quarterfinal,5,4,10,11,1.6,2.0,0.8,0.6
+2022-11-30,Poland,Argentina,0,2,World Cup,Round of 16,26,3,6,11,0.9,1.9,1.2,0.5
+2022-11-29,France,Poland,3,1,World Cup,Round of 16,4,26,10,6,2.1,0.9,0.4,1.2
+2022-11-28,Morocco,Canada,2,1,World Cup,Group,22,41,8,5,1.3,1.0,0.7,1.5
+2022-11-26,Argentina,Mexico,2,0,World Cup,Group,3,15,9,7,1.8,1.1,0.6,1.0
+2022-11-22,France,Australia,4,1,World Cup,Group,4,38,8,4,2.0,1.2,0.5,1.3
+2022-11-23,Morocco,Croatia,0,0,World Cup,Group,22,12,7,8,1.2,1.2,0.7,1.0
+2022-11-23,Belgium,Morocco,0,2,World Cup,Group,2,22,9,7,1.7,1.2,0.8,0.7
+2021-10-13,France,Belgium,3,2,UEFA Nations League,Semifinal,3,1,11,10,2.2,2.0,0.5,0.7
+2021-10-10,Spain,France,1,2,UEFA Nations League,Final,6,3,9,11,1.5,2.2,0.8,0.5
+2021-06-29,France,Switzerland,3,3,Euro,Round of 16,2,13,10,8,1.9,1.3,0.6,1.0
+2021-06-23,Portugal,France,2,2,Euro,Group,5,2,9,10,1.6,1.9,0.9,0.6
+2021-06-15,France,Germany,1,0,Euro,Group,2,12,9,8,1.9,1.4,0.6,0.9
+2020-11-17,France,Sweden,0,1,UEFA Nations League,Group,2,17,10,7,2.0,1.1,0.5,1.0
+2020-09-08,France,Croatia,2,1,UEFA Nations League,Group,2,8,9,8,2.0,1.3,0.5,0.9
+2019-06-15,France,Germany,2,1,Euro Qualifier,Group,2,14,10,8,2.1,1.5,0.4,0.9
+2018-07-15,France,Croatia,4,2,World Cup,Final,7,20,12,10,1.8,1.5,0.5,0.8
+2018-07-11,France,Belgium,1,0,World Cup,Semifinal,7,3,11,10,1.7,2.0,0.5,0.6
+2018-07-06,France,Uruguay,2,0,World Cup,Quarterfinal,7,5,10,9,1.7,1.4,0.5,0.7
+2018-06-30,France,Argentina,4,3,World Cup,Round of 16,7,5,9,8,1.6,1.5,0.6,0.8
+2018-06-26,France,Denmark,0,0,World Cup,Group,7,12,8,7,1.6,1.2,0.6,0.9
+2018-06-21,France,Peru,1,0,World Cup,Group,7,11,7,6,1.5,1.1,0.7,1.0
+2018-06-16,France,Australia,2,1,World Cup,Group,7,36,6,5,1.5,1.0,0.7,1.2
+2018-06-15,Portugal,Spain,3,3,World Cup,Group,4,10,8,9,1.8,1.7,0.8,0.7
+2018-06-20,Morocco,Iran,0,1,World Cup,Group,41,34,4,5,0.8,0.9,1.5,1.0
+2018-06-15,Morocco,Portugal,0,1,World Cup,Group,41,4,4,8,0.8,1.8,1.5,0.8
+2018-06-25,Morocco,Spain,2,2,World Cup,Group,41,10,5,9,0.9,1.7,1.4,0.7
+2023-09-12,France,Germany,2,1,Friendly,Group,2,16,11,8,2.1,1.6,0.4,1.0
+2023-06-16,France,Gibraltar,3,0,Euro Qualifier,Group,2,200,12,2,2.3,0.3,0.3,2.5
+2023-03-24,France,Netherlands,4,0,Euro Qualifier,Group,2,6,11,9,2.2,1.5,0.4,0.8
+2024-06-17,France,Austria,1,0,Euro,Group,2,25,10,7,2.0,1.0,0.5,1.1
+2024-06-21,France,Netherlands,0,0,Euro,Group,2,6,10,8,2.0,1.5,0.5,0.8
+2024-06-25,France,Poland,1,1,Euro,Group,2,26,10,6,2.0,0.9,0.5,1.2
+2024-07-01,France,Belgium,1,0,Euro,Round of 16,2,3,11,9,2.0,1.8,0.4,0.7
+2024-07-05,Portugal,France,0,0,Euro,Quarterfinal,6,2,9,11,1.6,2.0,0.8,0.4
+2024-07-09,Spain,France,2,1,Euro,Semifinal,8,2,10,11,1.7,2.0,0.7,0.4
+2023-03-26,Morocco,Brazil,2,1,Friendly,Group,11,1,9,10,1.4,2.0,0.8,0.5
+2023-09-08,Morocco,Liberia,3,0,Africa Cup Qualifier,Group,13,120,10,3,1.5,0.5,0.7,1.8
+2024-01-17,Morocco,Tanzania,1,0,Africa Cup,Group,13,107,9,5,1.4,0.8,0.7,1.2
+2024-01-21,Morocco,DR Congo,1,1,Africa Cup,Group,13,67,9,6,1.4,1.0,0.7,1.0
+2024-01-24,Morocco,Zambia,1,0,Africa Cup,Group,13,87,10,5,1.4,0.9,0.6,1.1
+2024-01-29,Morocco,South Africa,1,0,Africa Cup,Round of 16,13,59,10,7,1.4,1.0,0.6,1.0
+2024-02-02,Morocco,Nigeria,0,0,Africa Cup,Semifinal,13,40,10,8,1.4,1.1,0.6,0.9
+2024-02-04,Morocco,Cape Verde,1,0,Africa Cup,Third Place,13,65,10,7,1.4,0.9,0.6,1.0
+2025-06-10,France,Belgium,2,0,UEFA Nations League,Semifinal,2,3,12,9,2.1,1.8,0.3,0.7
+2025-06-14,France,Spain,2,1,UEFA Nations League,Final,2,8,12,10,2.1,1.7,0.3,0.7
+2025-03-20,Morocco,Angola,2,0,Friendly,Group,12,93,10,4,1.5,0.7,0.6,1.3
+2025-03-25,Morocco,Zambia,3,1,Friendly,Group,12,87,10,5,1.5,0.9,0.6,1.1
+2026-06-15,France,USA,3,0,World Cup,Group,2,14,13,7,2.8,1.2,0.4,1.0
+2026-06-21,France,Senegal,2,1,World Cup,Group,2,18,13,8,2.6,1.3,0.4,0.9
+2026-06-27,France,Paraguay,1,0,World Cup,Group,2,52,13,6,2.4,0.9,0.4,1.1
+2026-07-04,France,Paraguay,1,0,World Cup,Round of 16,2,52,15,7,2.4,0.9,0.4,1.0
+2026-06-14,Morocco,Netherlands,2,1,World Cup,Group,13,7,9,8,1.6,1.4,0.7,0.9
+2026-06-20,Morocco,Canada,1,1,World Cup,Group,13,41,9,6,1.5,1.1,0.7,1.2
+2026-06-26,Morocco,Japan,0,1,World Cup,Group,13,17,9,8,1.5,1.3,0.7,0.9
+2026-07-03,Morocco,Canada,3,0,World Cup,Round of 16,13,41,12,7,1.7,1.1,0.5,1.2
+1999-01-16,Morocco,France,1,0,Friendly,Group,35,2,6,10,1.0,2.0,1.2,0.5
+2007-11-17,France,Morocco,2,2,Friendly,Group,8,35,9,6,1.8,1.0,0.6,1.2
+2010-03-03,France,Spain,0,2,Friendly,Group,9,1,8,11,1.7,2.0,0.7,0.4
+2010-06-11,France,Uruguay,0,0,World Cup,Group,9,16,7,7,1.5,1.2,0.8,0.9
+2010-06-17,France,Mexico,0,2,World Cup,Group,9,17,6,7,1.5,1.1,0.8,1.0
+2010-06-22,France,South Africa,1,2,World Cup,Group,9,83,5,5,1.5,1.0,0.9,1.3
+2014-06-15,France,Honduras,3,0,World Cup,Group,10,34,8,4,1.8,0.8,0.6,1.5
+2014-06-20,Switzerland,France,2,5,World Cup,Group,8,10,7,8,1.3,1.8,0.9,0.6
+2014-06-25,Ecuador,France,0,0,World Cup,Group,25,10,6,8,1.0,1.8,1.0,0.6
+2014-06-30,France,Nigeria,2,0,World Cup,Round of 16,10,44,9,6,1.8,1.0,0.6,1.0
+2014-07-04,France,Germany,0,1,World Cup,Quarterfinal,10,2,9,10,1.8,1.6,0.6,0.5
+2016-06-10,France,Romania,2,1,Euro,Group,3,22,8,5,1.9,1.0,0.5,1.2
+2016-06-15,France,Albania,2,0,Euro,Group,3,42,9,4,1.9,0.7,0.5,1.5
+2016-06-22,France,Switzerland,0,0,Euro,Group,3,8,10,7,1.9,1.3,0.5,0.9
+2016-06-26,France,Republic of Ireland,2,1,Euro,Round of 16,3,31,10,6,1.9,1.0,0.5,1.0
+2016-07-03,France,Iceland,5,2,Euro,Quarterfinal,3,34,11,7,2.0,1.2,0.4,1.1
+2016-07-07,Germany,France,0,2,Euro,Semifinal,2,3,10,11,1.6,2.0,0.5,0.4
+2016-07-10,France,Portugal,0,1,Euro,Final,3,6,11,9,2.0,1.4,0.4,0.7
+2022-09-22,France,Austria,2,0,UEFA Nations League,Group,1,25,10,6,2.1,1.0,0.4,1.1
+2022-09-25,Denmark,France,2,0,UEFA Nations League,Group,10,1,7,10,1.2,2.1,0.9,0.4
+2022-11-13,France,Denmark,2,1,UEFA Nations League,Group,1,10,10,7,2.1,1.2,0.4,0.9
+2022-11-16,Croatia,France,1,0,UEFA Nations League,Group,12,1,8,10,1.2,2.1,1.0,0.4
+2023-11-18,France,Gibraltar,14,0,Euro Qualifier,Group,2,200,12,2,2.5,0.3,0.3,2.5
+2023-11-21,Greece,France,2,2,Euro Qualifier,Group,47,2,6,12,1.0,2.5,1.1,0.3
+2022-11-01,Brazil,Argentina,1,0,Friendly,Group,1,3,10,11,2.0,1.9,0.5,0.5
+2022-12-03,Netherlands,Argentina,2,2,World Cup,Quarterfinal,8,3,8,11,1.5,1.9,0.9,0.5
+2022-12-13,Argentina,Croatia,3,0,World Cup,Semifinal,3,12,11,9,1.9,1.2,0.5,1.0
+2023-03-23,Argentina,Panama,2,0,Friendly,Group,2,60,11,4,2.0,0.8,0.4,1.5
+2023-06-20,Argentina,Australia,2,0,Friendly,Group,1,27,12,6,2.0,1.0,0.3,1.0
+2024-06-20,Argentina,Canada,2,0,Copa America,Group,1,48,11,6,2.0,1.0,0.3,1.2
+2024-07-09,Argentina,Canada,2,0,Copa America,Semifinal,1,48,12,7,2.0,1.0,0.3,1.2
+2024-07-14,Argentina,Colombia,1,0,Copa America,Final,1,12,12,9,2.0,1.3,0.3,0.8
+2022-12-05,Brazil,South Korea,4,1,World Cup,Round of 16,1,28,10,7,2.0,1.4,0.5,1.0
+2022-12-09,Croatia,Brazil,1,1,World Cup,Quarterfinal,12,1,9,10,1.2,2.0,1.0,0.5
+2022-12-02,Brazil,Cameroon,0,1,World Cup,Group,1,43,9,6,2.0,1.0,0.5,1.2
+2022-11-28,Brazil,Switzerland,1,0,World Cup,Group,1,15,8,7,2.0,1.1,0.5,0.9
+2022-11-24,Brazil,Serbia,2,0,World Cup,Group,1,21,7,6,2.0,1.2,0.5,1.0
+2023-09-08,Germany,Japan,1,4,Friendly,Group,15,24,7,8,1.5,1.3,0.9,0.9
+2024-06-14,Germany,Scotland,5,1,Euro,Group,16,36,8,5,1.6,1.0,0.9,1.2
+2024-06-19,Germany,Hungary,2,0,Euro,Group,16,26,9,6,1.6,1.1,0.8,1.1
+2024-06-23,Switzerland,Germany,1,1,Euro,Group,15,16,7,9,1.3,1.6,0.9,0.8
+2024-06-29,Germany,Denmark,2,0,Euro,Round of 16,16,21,10,7,1.6,1.2,0.7,1.0
+2024-07-05,Spain,Germany,2,1,Euro,Quarterfinal,8,16,10,10,1.7,1.6,0.7,0.7
+2022-12-01,Japan,Spain,2,1,World Cup,Group,24,7,8,9,1.3,1.7,0.9,0.7
+2022-11-27,Japan,Costa Rica,0,1,World Cup,Group,24,31,7,5,1.3,0.9,0.9,1.3
+2022-11-23,Japan,Germany,2,1,World Cup,Group,24,11,6,8,1.3,1.5,0.9,0.9
+2022-12-05,Japan,Croatia,1,1,World Cup,Round of 16,24,12,9,9,1.3,1.2,0.8,1.0
+2023-10-17,England,Italy,3,1,Euro Qualifier,Group,4,9,10,8,2.0,1.4,0.5,0.8
+2024-06-16,Serbia,England,0,1,Euro,Group,33,4,6,10,1.2,2.0,1.0,0.5
+2024-06-20,Denmark,England,1,1,Euro,Group,21,4,7,10,1.2,2.0,1.0,0.5
+2024-06-25,England,Slovenia,0,0,Euro,Group,4,57,10,6,2.0,0.8,0.5,1.3
+2024-06-30,England,Slovakia,2,1,Euro,Round of 16,4,48,11,7,2.0,1.0,0.4,1.1
+2024-07-06,England,Switzerland,1,1,Euro,Quarterfinal,4,15,11,8,2.0,1.3,0.4,0.9
+2024-07-10,Netherlands,England,1,2,Euro,Semifinal,7,4,8,11,1.5,2.0,0.8,0.4
+2022-11-21,England,Iran,6,2,World Cup,Group,5,20,8,5,2.0,1.2,0.6,1.0
+2022-11-25,England,USA,0,0,World Cup,Group,5,16,7,6,2.0,1.1,0.6,0.9
+2022-11-29,Wales,England,0,3,World Cup,Group,19,5,5,8,0.9,2.0,1.2,0.6
+2022-12-04,Senegal,England,0,3,World Cup,Round of 16,18,5,7,9,1.3,2.0,0.9,0.6
+2023-03-23,Italy,England,1,2,Euro Qualifier,Group,9,4,7,10,1.4,2.0,0.8,0.5
+2025-06-08,Spain,France,1,2,UEFA Nations League,Group,8,2,10,12,1.7,2.1,0.7,0.3
+2025-06-12,Portugal,Spain,2,1,UEFA Nations League,Group,6,8,9,10,1.6,1.7,0.8,0.7
+2025-06-18,Netherlands,France,1,2,UEFA Nations League,Group,7,2,8,12,1.5,2.1,0.9,0.3
+2025-06-22,Croatia,Spain,0,1,UEFA Nations League,Group,12,8,8,10,1.2,1.7,1.0,0.7
+2025-06-26,Belgium,France,0,1,UEFA Nations League,Group,3,2,9,12,1.8,2.1,0.7,0.3
+2025-07-01,Italy,Spain,0,2,UEFA Nations League,Semifinal,9,8,8,10,1.4,1.7,0.8,0.7
+2025-07-05,Germany,France,1,2,UEFA Nations League,Semifinal,15,2,8,12,1.5,2.1,0.9,0.3
+2025-06-09,Morocco,Egypt,2,0,Africa Cup Qualifier,Group,12,36,10,7,1.5,1.0,0.6,1.0
+2025-06-13,Morocco,Tunisia,1,0,Africa Cup Qualifier,Group,12,40,10,6,1.5,1.0,0.6,1.1
+2025-06-17,Morocco,Algeria,2,1,Africa Cup Qualifier,Group,12,32,10,8,1.5,1.1,0.6,0.9
+2025-06-21,Morocco,Cameroon,1,1,Africa Cup Qualifier,Group,12,45,10,7,1.5,1.0,0.6,1.0
+2025-06-25,Morocco,Nigeria,2,0,Africa Cup Qualifier,Group,12,40,11,8,1.6,1.1,0.5,0.9
+2026-06-11,Brazil,Serbia,2,0,World Cup,Group,1,21,11,6,2.1,1.2,0.4,1.0
+2026-06-17,Brazil,Switzerland,1,1,World Cup,Group,1,15,11,7,2.1,1.1,0.4,0.9
+2026-06-23,Cameroon,Brazil,0,3,World Cup,Group,43,1,6,12,1.0,2.1,1.2,0.4
+2026-07-02,Brazil,South Korea,3,1,World Cup,Round of 16,1,28,13,8,2.2,1.4,0.3,1.0
+2026-06-12,Argentina,Saudi Arabia,2,0,World Cup,Group,1,56,11,5,2.0,0.8,0.3,1.4
+2026-06-18,Argentina,Poland,1,0,World Cup,Group,1,26,12,6,2.0,0.9,0.3,1.2
+2026-06-24,Mexico,Argentina,1,2,World Cup,Group,15,1,7,12,1.1,2.0,1.0,0.3
+2026-07-01,Argentina,Netherlands,2,1,World Cup,Round of 16,1,7,13,8,2.0,1.5,0.3,0.8
+2026-06-13,Spain,Costa Rica,3,0,World Cup,Group,8,31,10,5,1.8,0.9,0.6,1.3
+2026-06-19,Germany,Spain,1,1,World Cup,Group,15,8,8,10,1.5,1.8,0.9,0.6
+2026-06-25,Japan,Spain,0,2,World Cup,Group,17,8,8,10,1.3,1.8,0.9,0.6
+2026-07-02,Spain,Croatia,2,0,World Cup,Round of 16,8,12,11,9,1.8,1.2,0.5,1.0
+2026-06-16,England,Iran,2,0,World Cup,Group,4,20,10,5,2.0,1.2,0.5,1.0
+2026-06-22,USA,England,0,0,World Cup,Group,14,4,7,10,1.2,2.0,1.0,0.5
+2026-06-28,Wales,England,0,2,World Cup,Group,19,4,5,11,0.9,2.0,1.2,0.4
+2026-07-05,England,Senegal,2,1,World Cup,Round of 16,4,18,12,8,2.0,1.3,0.4,0.9
+2026-06-14,Portugal,Ghana,3,1,World Cup,Group,6,60,10,5,1.8,1.0,0.7,1.2
+2026-06-20,Uruguay,Portugal,0,2,World Cup,Group,14,6,7,10,1.2,1.8,0.9,0.7
+2026-06-26,South Korea,Portugal,1,1,World Cup,Group,28,6,7,10,1.4,1.8,1.0,0.7
+2026-07-04,Portugal,Switzerland,2,0,World Cup,Round of 16,6,15,11,8,1.8,1.3,0.6,0.9
+2018-07-07,Sweden,England,0,2,World Cup,Quarterfinal,24,12,7,9,1.0,1.6,1.2,0.8
+2018-07-08,Russia,Croatia,2,2,World Cup,Quarterfinal,70,20,8,9,1.3,1.5,1.0,0.8
+2018-07-10,France,Belgium,1,0,World Cup,Semifinal,7,3,11,10,1.7,2.0,0.5,0.6
+2018-07-11,England,Croatia,1,2,World Cup,Semifinal,12,20,9,10,1.6,1.5,0.8,0.8
+2022-11-05,France,Netherlands,2,1,UEFA Nations League,Group,1,8,10,8,2.1,1.5,0.4,0.8
+2022-11-08,Italy,France,1,3,UEFA Nations League,Group,9,1,7,10,1.4,2.1,0.8,0.4
+2023-06-16,France,Gibraltar,3,0,Euro Qualifier,Group,2,200,11,2,2.2,0.3,0.4,2.5
+2023-09-07,France,Germany,2,1,Friendly,Group,2,16,11,8,2.1,1.6,0.4,1.0
+2024-03-23,France,Germany,0,2,Friendly,Group,2,16,11,8,2.0,1.6,0.4,1.0
+2024-06-17,France,Austria,1,0,Euro,Group,2,25,10,7,2.0,1.0,0.5,1.1
+2024-07-09,Spain,France,2,1,Euro,Semifinal,8,2,10,11,1.7,2.0,0.7,0.4
+2025-03-20,Morocco,Angola,2,0,Friendly,Group,12,93,10,4,1.5,0.7,0.6,1.3
+2025-03-25,Morocco,Zambia,3,1,Friendly,Group,12,87,10,5,1.5,0.9,0.6,1.1
+2025-06-09,Morocco,Egypt,2,0,Africa Cup Qualifier,Group,12,36,10,7,1.5,1.0,0.6,1.0
+2025-06-17,Morocco,Algeria,2,1,Africa Cup Qualifier,Group,12,32,10,8,1.5,1.1,0.6,0.9
+2025-06-25,Morocco,Nigeria,2,0,Africa Cup Qualifier,Group,12,40,11,8,1.6,1.1,0.5,0.9
+2022-12-01,Canada,Morocco,1,2,World Cup,Group,41,22,5,8,1.1,1.2,1.2,0.7
+2022-11-27,Belgium,Morocco,0,2,World Cup,Group,2,22,9,7,1.7,1.2,0.8,0.7
+2022-11-23,Morocco,Croatia,0,0,World Cup,Group,22,12,7,8,1.2,1.2,0.7,1.0
+2019-03-26,Morocco,Argentina,0,1,Friendly,Group,40,1,6,10,1.0,2.0,1.2,0.5
+2018-06-15,Morocco,Iran,0,1,World Cup,Group,41,34,4,5,0.8,0.9,1.5,1.0
+2018-06-20,Portugal,Morocco,1,0,World Cup,Group,4,41,8,4,1.8,0.8,0.8,1.5
+2018-06-25,Morocco,Spain,2,2,World Cup,Group,41,10,5,9,0.9,1.7,1.4,0.7
+2021-11-16,France,Finland,2,0,World Cup Qualifier,Group,3,54,10,5,2.0,0.8,0.5,1.3
+2021-11-13,France,Kazakhstan,8,0,World Cup Qualifier,Group,3,125,10,3,2.0,0.5,0.5,2.0
+2021-09-07,France,Bosnia,1,1,World Cup Qualifier,Group,3,58,9,5,2.0,0.9,0.5,1.2
+2021-09-04,Ukraine,France,1,1,World Cup Qualifier,Group,27,3,6,9,1.0,2.0,1.0,0.5
+2021-06-23,Portugal,France,2,2,Euro,Group,5,2,9,10,1.6,1.9,0.9,0.6
+2021-06-19,Hungary,France,1,1,Euro,Group,37,2,5,9,0.9,1.9,1.2,0.6
+2021-06-15,France,Germany,1,0,Euro,Group,2,12,9,8,1.9,1.4,0.6,0.9
+2020-11-17,France,Sweden,0,1,UEFA Nations League,Group,2,17,10,7,2.0,1.1,0.5,1.0
+2020-10-11,France,Portugal,0,0,UEFA Nations League,Group,2,6,9,9,2.0,1.4,0.5,0.7
+2020-09-08,France,Croatia,2,1,UEFA Nations League,Group,2,8,8,8,2.0,1.3,0.5,0.9
+2019-06-11,Turkey,France,0,2,Euro Qualifier,Group,36,2,6,10,1.0,2.1,1.1,0.4
+2019-03-25,France,Iceland,4,0,Euro Qualifier,Group,2,36,10,5,2.1,0.9,0.4,1.3
+2018-10-11,Netherlands,France,2,1,UEFA Nations League,Group,14,7,7,10,1.5,1.8,0.9,0.5
+2018-10-07,France,Netherlands,2,1,UEFA Nations League,Group,7,14,9,7,1.8,1.5,0.5,0.9
+2018-09-09,France,Germany,0,0,UEFA Nations League,Group,7,2,8,10,1.8,1.6,0.5,0.5
+2017-10-10,France,Belarus,2,1,World Cup Qualifier,Group,7,78,10,4,1.9,0.7,0.5,1.5
+2017-09-03,France,Luxembourg,0,0,World Cup Qualifier,Group,7,95,9,3,1.9,0.5,0.5,2.0
+2016-07-03,France,Iceland,5,2,Euro,Quarterfinal,3,34,11,7,2.0,1.2,0.4,1.1
+2016-06-30,France,Republic of Ireland,2,1,Euro,Round of 16,3,31,10,6,1.9,1.0,0.5,1.0
+2014-07-04,France,Germany,0,1,World Cup,Quarterfinal,10,2,9,10,1.8,1.6,0.6,0.5
+2014-06-30,France,Nigeria,2,0,World Cup,Round of 16,10,44,9,6,1.8,1.0,0.6,1.0
+2026-06-28,Netherlands,France,1,2,World Cup,Round of 16,7,2,8,14,1.5,2.4,0.8,0.4
+2026-06-22,Morocco,USA,2,0,World Cup,Group,13,14,10,7,1.5,1.2,0.6,1.0
+2026-06-18,France,Colombia,3,1,World Cup,Group,2,15,12,8,2.6,1.3,0.4,0.9
+2026-06-12,Morocco,South Korea,1,0,World Cup,Group,13,28,9,7,1.4,1.4,0.7,1.0
+2023-12-30,Morocco,Tanzania,1,0,Africa Cup,Group,13,107,9,5,1.4,0.8,0.7,1.2
+2024-02-04,Morocco,Cape Verde,1,0,Africa Cup,Third Place,13,65,10,7,1.4,0.9,0.6,1.0
+2024-01-29,Morocco,South Africa,1,0,Africa Cup,Round of 16,13,59,10,7,1.4,1.0,0.6,1.0
+2023-03-26,Morocco,Brazil,2,1,Friendly,Group,11,1,9,10,1.4,2.0,0.8,0.5
+2022-09-27,Morocco,Chile,2,0,Friendly,Group,22,17,8,6,1.2,1.0,0.7,1.1
+2022-06-01,Morocco,Guinea,1,0,Africa Cup Qualifier,Group,24,77,7,5,1.1,0.8,0.8,1.2
+2021-11-16,France,Finland,2,0,World Cup Qualifier,Group,3,54,10,5,2.0,0.8,0.5,1.3
+2021-10-07,Belgium,France,2,3,UEFA Nations League,Semifinal,1,3,10,10,2.0,2.2,0.7,0.5
+2021-10-10,Spain,France,1,2,UEFA Nations League,Final,6,3,9,11,1.5,2.2,0.8,0.5
+2020-11-11,France,Finland,0,2,Friendly,Group,2,54,10,5,2.0,0.8,0.5,1.3
+2018-07-15,France,Croatia,4,2,World Cup,Final,7,20,12,10,1.8,1.5,0.5,0.8
+2018-07-06,France,Uruguay,2,0,World Cup,Quarterfinal,7,5,10,9,1.7,1.4,0.5,0.7
+2018-06-30,France,Argentina,4,3,World Cup,Round of 16,7,5,9,8,1.6,1.5,0.6,0.8
